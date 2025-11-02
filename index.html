@@ -4,36 +4,63 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CampusBuddy Chatbot</title>
+
+  <!-- Dialogflow Messenger -->
   <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+
   <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
     body {
-      font-family: Poppins, sans-serif;
-      background-color: #0d0d1a;
-      color: white;
+      background: linear-gradient(135deg, #0d0d1a, #1a1a2e);
+      font-family: 'Poppins', sans-serif;
+      height: 100vh;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      height: 100vh;
+      color: white;
     }
-    df-messenger {
+
+    h1 {
+      margin-bottom: 15px;
+      font-size: 28px;
+      color: #a78bfa;
+    }
+
+    .chat-container {
       width: 400px;
       height: 600px;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 0 25px rgba(167, 139, 250, 0.5);
+    }
+
+    df-messenger {
+      width: 100%;
+      height: 100%;
       --df-messenger-bot-message: #4a90e2;
-      --df-messenger-button-titlebar-color: #4a90e2;
       --df-messenger-user-message: #50e3c2;
+      --df-messenger-button-titlebar-color: #6c63ff;
+      --df-messenger-chat-background-color: #0d0d1a;
     }
   </style>
 </head>
+
 <body>
   <h1>🤖 CampusBuddy Chatbot</h1>
 
-  <!-- Dialogflow Chatbot -->
-  <df-messenger
-    intent="WELCOME"
-    chat-title="CampusBuddy"
-    agent-id="7ceece90-2116-4cef-bf64-a8a9cd4e5402"
-    language-code="en"
-  ></df-messenger>
+  <div class="chat-container">
+    <df-messenger
+      intent="WELCOME"
+      chat-title="CampusBuddy"
+      agent-id="7ceece90-2116-4cef-bf64-a8a9cd4e5402"
+      language-code="en">
+    </df-messenger>
+  </div>
+
 </body>
 </html>

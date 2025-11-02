@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusBuddy Chatbot</title>
+  <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+  <style>
+    body {
+      font-family: Poppins, sans-serif;
+      background-color: #0d0d1a;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    df-messenger {
+      width: 400px;
+      height: 600px;
+      --df-messenger-bot-message: #4a90e2;
+      --df-messenger-button-titlebar-color: #4a90e2;
+      --df-messenger-user-message: #50e3c2;
+    }
+  </style>
+</head>
+<body>
+  <h1>🤖 CampusBuddy Chatbot</h1>
+
+  <!-- Dialogflow Chatbot -->
+  <df-messenger
+    intent="WELCOME"
+    chat-title="CampusBuddy"
+    agent-id="7ceece90-2116-4cef-bf64-a8a9cd4e5402"
+    language-code="en"
+  ></df-messenger>
+</body>
+</html>
